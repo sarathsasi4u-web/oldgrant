@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Simple cartoon robot-buddy face mark, drawn as vector art (no image assets needed) -->
+    <path
+        android:fillColor="#219EBC"
+        android:pathData="M34,40 h40 a10,10 0 0 1 10,10 v22 a10,10 0 0 1 -10,10 h-40 a10,10 0 0 1 -10,-10 v-22 a10,10 0 0 1 10,-10 z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M46,58 m-7,0 a7,7 0 1 0 14,0 a7,7 0 1 0 -14,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,58 m-7,0 a7,7 0 1 0 14,0 a7,7 0 1 0 -14,0" />
+    <path
+        android:fillColor="#023047"
+        android:pathData="M46,58 m-3,0 a3,3 0 1 0 6,0 a3,3 0 1 0 -6,0" />
+    <path
+        android:fillColor="#023047"
+        android:pathData="M70,58 m-3,0 a3,3 0 1 0 6,0 a3,3 0 1 0 -6,0" />
+    <path
+        android:fillColor="#FB8500"
+        android:pathData="M48,74 h20 a10,6 0 0 1 -20,0 z" />
+    <path
+        android:fillColor="#219EBC"
+        android:pathData="M52,26 h6 v14 h-6 z" />
+    <path
+        android:fillColor="#FFB703"
+        android:pathData="M55,20 m-8,0 a8,8 0 1 0 16,0 a8,8 0 1 0 -16,0" />
+</vector>

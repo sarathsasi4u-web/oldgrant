@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.TinyTots3D" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#FFB703</item>
+        <item name="android:windowBackground">#FFF8E7</item>
+    </style>
+</resources>
